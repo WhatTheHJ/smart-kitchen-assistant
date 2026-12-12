@@ -1,6 +1,6 @@
 # Smart Kitchen Assistant
 
-**온디바이스 AI 기반 실시간 연기 감지 및 Hands-Free 레시피·타이머 제어 시스템**
+**AI 기반 실시간 연기 감지 및 Hands-Free 레시피·타이머 제어 시스템**
 
 | 기간 | 인원 |
 |---|---|
